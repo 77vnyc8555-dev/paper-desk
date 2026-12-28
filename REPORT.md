@@ -1,1 +1,1 @@
-{"balance": 48.8764, "closed": 5, "open": 1, "win_rate": 20.0, "fees": 0.2486}
+{"balance": 49.4507, "closed": 6, "open": 1, "win_rate": 33.3, "fees": 0.2993}
